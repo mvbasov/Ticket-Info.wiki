@@ -54,7 +54,7 @@
   <th>P4:</th>
   <td><font color="green">A.A.A.A</font></td>
   <td><font color="green">A.A.A.A</font></td>
-  <td><font color="green">A.A.font color="gold">T.T</font></td>
+  <td><font color="green">A.A.</font><font color="gold">T.T</font></td>
   <td><font color="gold">T.T.T.T</font></td>
   <td><font color="gold">T.T.T.T</font></td>
   <td><font color="brown">N.N.N.N</font></td>
