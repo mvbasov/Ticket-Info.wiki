@@ -41,14 +41,14 @@
 </tr>
 <tr>
   <th>P3:</th>
-  <td><font color="blue">O O O O</font></td>
-  <td><font color="blue">O O O O</font></td>
-  <td><font color="blue">O O O O</font></td>
-  <td><font color="blue">O O O O</font></td>
-  <td><font color="blue">O O O O</font></td>
-  <td><font color="blue">O O O O</font></td>
-  <td><font color="blue">O O O O</font></td>
-  <td><font color="blue">O O O O</font></td>
+  <td><font color="blue">O.O.O.O</font></td>
+  <td><font color="blue">O.O.O.O</font></td>
+  <td><font color="blue">O.O.O.O</font></td>
+  <td><font color="blue">O.O.O.O</font></td>
+  <td><font color="blue">O.O.O.O</font></td>
+  <td><font color="blue">O.O.O.O</font></td>
+  <td><font color="blue">O.O.O.O</font></td>
+  <td><font color="blue">O.O.O.O</font></td>
 </tr>
 <tr>
   <th>P4:</th>
