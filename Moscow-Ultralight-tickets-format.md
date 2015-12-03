@@ -8,12 +8,12 @@
 <caption>Memory map</caption>
 <tr>
   <th>0:</th>
-  <td><font color="red">M M M M</font></td>
-  <td><font color="red">M M M M</font></td>
-  <td><font color="red">E E E E</font></td>
-  <td><font color="red">E E E E</font></td>
-  <td><font color="red">E E E E</font></td>
-  <td><font color="red">E E E E</font></td>
+  <td><font color="red">M.M.M.M</font></td>
+  <td><font color="red">M.M.M.M</font></td>
+  <td><font color="red">E.E.E.E</font></td>
+  <td><font color="red">E.E.E.E</font></td>
+  <td><font color="red">E.E.E.E</font></td>
+  <td><font color="red">E E.E.E</font></td>
   <td><font color="red">S S S S</font></td>
   <td><font color="red">S S S S</font></td>
 </tr>
