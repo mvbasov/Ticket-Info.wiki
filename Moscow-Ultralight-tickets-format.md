@@ -7,18 +7,18 @@
   ">
 <caption>Memory map</caption>
 <tr>
-  <th>0:</th>
+  <th>P0:</th>
   <td><font color="red">M.M.M.M</font></td>
   <td><font color="red">M.M.M.M</font></td>
   <td><font color="red">E.E.E.E</font></td>
   <td><font color="red">E.E.E.E</font></td>
   <td><font color="red">E.E.E.E</font></td>
-  <td><font color="red">E E.E.E</font></td>
-  <td><font color="red">S S S S</font></td>
-  <td><font color="red">S S S S</font></td>
+  <td><font color="red">E.E.E.E</font></td>
+  <td><font color="red">S.S.S.S</font></td>
+  <td><font color="red">S.S.S.S</font></td>
 </tr>
 <tr>
-  <th>1:</th>
+  <th>P1:</th>
   <td><font color="red">E E E E</font></td>
   <td><font color="red">E E E E</font></td>
   <td><font color="red">E E E E</font></td>
@@ -29,7 +29,7 @@
   <td><font color="red">E E E E</font></td>
 </tr>
 <tr>
-  <th>2:</th>
+  <th>P2:</th>
   <td><font color="red">S S S S</font></td>
   <td><font color="red">S S S S</font></td>
   <td><font color="lightgrey">X X X X</font></td>
@@ -40,7 +40,7 @@
   <td><font color="ddack">L L L L</font></td>
 </tr>
 <tr>
-  <th>3:</th>
+  <th>P3:</th>
   <td><font color="blue">O O O O</font></td>
   <td><font color="blue">O O O O</font></td>
   <td><font color="blue">O O O O</font></td>
@@ -51,7 +51,7 @@
   <td><font color="blue">O O O O</font></td>
 </tr>
 <tr>
-  <th>4:</th>
+  <th>P4:</th>
   <td><font color="green">A A A A</font></td>
   <td><font color="green">A A A A</font></td>
   <td><font color="green">A A<font color="gold">T T</font></td>
@@ -62,7 +62,7 @@
   <td><font color="brown">N N N N</font></td>
 </tr>
 <tr>
-  <th>5:</th>
+  <th>P5:</th>
   <td><font color="brown">N N N N</font></td>
   <td><font color="brown">N N N N</font></td>
   <td><font color="brown">N N N N</font></td>
@@ -73,7 +73,7 @@
   <td><font color="purple">V V V V</font></td>
 </tr>
 <tr>
-  <th>6:</th>
+  <th>P6:</th>
   <td><font color="purple">V V V V</font></td>
   <td><font color="purple">V V V V</font></td>
   <td><font color="lightgrey">X X X X</font></td>
@@ -84,7 +84,7 @@
   <td><font color="lightgrey">X X X X</font></td>
 </tr>
 <tr>
-  <th>7:</th>
+  <th>P7:</th>
   <td><font color="lightgrey">X X X X</font></td>
   <td><font color="lightgrey">X X X X</font></td>
   <td><font color="lightgrey">X X X X</font></td>
@@ -95,7 +95,7 @@
   <td><font color="lightgrey">X X X X</font></td>
 </tr>
 <tr>
-  <th>8,12:</th>
+  <th>P8,P12:</th>
   <td><font color="orange">I I I I</font></td>
   <td><font color="orange">I I I I</font></td>
   <td><font color="orange">I I I I</font></td>
@@ -106,7 +106,7 @@
   <td><font color="lightgrey">X X X X</font></td>
 </tr>
 <tr>
-  <th>9,13:</th>
+  <th>P9,P13:</th>
   <td><font color="darkblue">C C C C</font></td>
   <td><font color="darkblue">C C C C</font></td>
   <td><font color="darkblue">C C C C</font></td>
@@ -117,7 +117,7 @@
   <td><font color="darkgreen">G G G G</font></td>
 </tr>
 <tr>
-  <th>10,14:</th>
+  <th>P10,P14:</th>
   <td><font color="coral">H H H H</font></td>
   <td><font color="coral">H H H H</font></td>
   <td><font color="coral">H H H H</font></td>
@@ -128,7 +128,7 @@
   <td><font color="coral">H H H H</font></td>
 </tr>
 <tr>
-  <th>11,15:</th>
+  <th>P11,P15:</th>
   <td><font color="darkred">U U U U</font></td>
   <td><font color="darkred">U U U U</font></td>
   <td><font color="darkred">U U U U</font></td>
