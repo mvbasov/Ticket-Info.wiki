@@ -133,9 +133,9 @@
   <td><font color="darkred">U U U U</font></td>
   <td><font color="darkred">U U U U</font></td>
   <td><font color="darkred">U U U U</font></td>
-  <td><font color="lightred">W W W W</font></td>
-  <td><font color="lightred">W W W W</font></td>
-  <td><font color="lightred">W W W </font><font color="lightgrey">X</font></td>
+  <td><font color="lightred">W.W.W.W</font></td>
+  <td><font color="lightred">W.W.W.W</font></td>
+  <td><font color="lightred">W.W.W.</font><font color="lightgrey">X</font></td>
   <td><font color="lightgrey">X X X X</font></td>
 </tr>
 </table>
