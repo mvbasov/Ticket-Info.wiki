@@ -1,10 +1,9 @@
 <table
   border="0"
-  cellspacing="1"
-  cellpadding="1"
   style="
     font-family:monospace;
-    font-size:8px;
+    font-size:1.1em;
+    border-spacing: 17px 0px;
   ">
 <caption>Memory map</caption>
 <tr>
